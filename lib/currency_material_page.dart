@@ -13,7 +13,6 @@ class _CurrencyMaterialPageState extends State<CurrencyMaterialPage> {
 
   @override
   Widget build(BuildContext contenxt) {
-    print('rebuld');
     final border = OutlineInputBorder(
       borderSide: BorderSide(width: 2.0, style: BorderStyle.solid),
       borderRadius: BorderRadius.all(Radius.circular(60.0)),
